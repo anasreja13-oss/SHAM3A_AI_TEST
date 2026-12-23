@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+client_secret*.json
+token.json
+output/
+logs/
+data/database/
+*.sqlite3
