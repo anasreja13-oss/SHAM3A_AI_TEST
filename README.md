@@ -1,0 +1,1 @@
+# SHAM3A_AI_TEST
