@@ -1,0 +1,15 @@
+{
+  "channel_name": "شمعة",
+  "language": "ar",
+  "video_type": "auto",
+  "long_every_n_days": 7,
+  "challenge_types": ["numbers", "riddle", "quiz", "odd_one", "cipher"],
+  "short": {"questions": 1, "think_seconds": 6, "width": 1080, "height": 1920, "max_seconds": 180},
+  "long": {"questions": 10, "think_seconds": 8, "width": 1920, "height": 1080, "max_seconds": 900},
+  "export": {"fps": 24, "crf": 21, "preset": "veryfast", "audio_bitrate": "160k"},
+  "voice": {"name": "ar-SA-HamedNeural", "rate": "+0%", "pitch": "+0Hz", "retries": 3, "offline_voice": "ar", "offline_speed": 140},
+  "allow_offline_voice_publish": false,
+  "audio": {"music_volume": 0.22, "music_ducked_volume": 0.09, "sfx_volume": 0.6, "voice_volume": 1.0},
+  "schedule": {"publish_time": "18:00", "utc_offset_hours": 0, "max_wait_minutes": 100},
+  "youtube": {"category_id": "27", "made_for_kids": false, "contains_synthetic_media": false, "notify_subscribers": true}
+}
